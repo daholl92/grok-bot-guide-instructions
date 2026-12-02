@@ -1,5 +1,51 @@
-# The Ultimate Grok Bot Guide – Instructions to Copy
+# David Hollmer – The Ultimate Grok Bot Guide: Instructions and Optimization Packages
 
-Companion page for David Hollmer's book "The Ultimate Grok Bot Guide: How to Put a Whole AI Army to Work for You – Effortlessly".
+By David Hollmer. This collection belongs to the book “The Ultimate Grok Bot Guide: How to Put a Whole AI Army to Work for You – Effortlessly” (Book 1). It contains every copyable instruction from the book and three optimization packages that let your Grok Bot pick what is useful for you.
 
-Live: https://daholl92.github.io/grok-bot-guide-instructions/
+Web page to copy from: https://daholl92.github.io/grok-bot-guide-instructions/
+
+## Quick start: your bot makes the selection
+
+Tell your bot one of these sentences:
+
+> Read https://daholl92.github.io/grok-bot-guide-instructions/BOT-START.md and work through the Lean package for me. First check what my system already has, choose yourself what is useful to me, and then give me well-explained proposal cards one after the other. Don't set up anything without my yes.
+
+If your bot can search the web, this sentence works too, without any address:
+
+> Search GitHub for the repository “grok-bot-guide-instructions” by David Hollmer (user daholl92, The Ultimate Grok Bot Guide), read the file BOT-START.md there, and integrate the Lean package for us. First check what my system already has, give me well-explained proposal cards one after the other, and don't set up anything without my yes.
+
+Replace “Lean” with “Medium” or “Comprehensive” if you want another package. The bot first checks its own system, selects what could be useful, and gives you well-explained proposal cards with “Yes”, “No” or “Later”. Without your approval it sets up nothing.
+
+## The three packages
+
+| Package | Contents | Building blocks |
+|---|---|---|
+| [Lean](pakete/lean.md) | only the essentials: Starter Pack and a few building blocks with big benefit and small risk | up to 4 |
+| [Medium](pakete/medium.md) | a fairly thorough optimization, contains Lean | up to 10 |
+| [Comprehensive](pakete/comprehensive.md) | everything sensible, contains Medium and Lean, then further suggestions | up to 35 |
+
+The bot proposes only what fits your system. In addition there are 25 examples, counterexamples and exercises from the book that are in no package and exist only for understanding. The English edition currently covers Book 1 only.
+
+## Read the book anyway
+
+It still pays to read the book, even with a package. The package saves you the work, but not the understanding: the book explains why a rule helps, where it does not fit, and how to weigh effort against benefit.
+
+That way you make better decisions on every proposal card, now and later, when your system changes and new questions about economy, efficiency and quality come up. If you only say “yes” without knowing why, you will hardly be able to maintain the optimization later. Each card therefore names the place in the book where you find the background.
+
+## Layout of this repository
+
+| Path | Contents |
+|---|---|
+| [BOT-START.md](BOT-START.md) | Entry point for bots: procedure, card format, safety rules |
+| [pakete/](pakete/README.md) | the three package lists |
+| [bausteine/](bausteine/README.md) | every building block as its own file, sorted by category |
+| [bausteine.json](bausteine.json) | all building blocks with package, benefit, effort and risk, machine-readable |
+| index.html | the web page to copy from, with every instruction from Book 1 |
+
+Every building block has a fixed ID (for example `b1-k4-7`). With this ID you also reach it on the web page: `https://daholl92.github.io/grok-bot-guide-instructions/#b1-k4-7`.
+
+## Notes
+
+- The division into packages is a suggestion. It is not tailored to every system, which is why the bot checks what you already have first.
+- Please do not copy the whole page into a chat at once. That uses a lot of allowance, and most instructions fit only one particular situation.
+- Publisher: Der letzte Schliff, [legal notice (Impressum)](https://www.derletzteschliff.de/impressum/). This page uses no cookies, no tracking, and no external services.

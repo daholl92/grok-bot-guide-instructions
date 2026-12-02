@@ -1,0 +1,1079 @@
+{
+ "title": "David Hollmer – The Ultimate Grok Bot Guide: Instructions and Optimization Packages",
+ "source": "https://daholl92.github.io/grok-bot-guide-instructions/",
+ "packages": {
+  "lean": {
+   "name": "Lean",
+   "description": "Only the essentials: the Starter Pack and a few more building blocks that bring a lot and risk little. Mostly rules are added; everything is easy to undo.",
+   "list": "https://daholl92.github.io/grok-bot-guide-instructions/pakete/lean.md",
+   "new_blocks": 4,
+   "blocks_total": 4
+  },
+  "medium": {
+   "name": "Medium",
+   "description": "A fairly thorough optimization. Contains everything in Lean and also sets up profiles, memory, handovers and reporting lines more reliably.",
+   "list": "https://daholl92.github.io/grok-bot-guide-instructions/pakete/medium.md",
+   "new_blocks": 6,
+   "blocks_total": 10
+  },
+  "comprehensive": {
+   "name": "Comprehensive",
+   "description": "Everything that makes sense for your bot system. Contains Medium and Lean. Afterwards your bot makes further suggestions of its own, building on what was set up.",
+   "list": "https://daholl92.github.io/grok-bot-guide-instructions/pakete/comprehensive.md",
+   "new_blocks": 25,
+   "blocks_total": 35
+  }
+ },
+ "categories": [
+  {
+   "id": "grundregeln",
+   "name": "Core rules and reports",
+   "description": "Rules that apply to almost every bot: safety, error behavior, reports you can verify."
+  },
+  {
+   "id": "messen",
+   "name": "Measuring and evaluating",
+   "description": "Measure usage, evaluate results."
+  },
+  {
+   "id": "profile",
+   "name": "Profiles, memory and rule upkeep",
+   "description": "Keep profiles lean, put rules in the right place, maintain memory."
+  },
+  {
+   "id": "auftraege",
+   "name": "Assignments and handovers",
+   "description": "Give good assignments, hand work over cleanly, keep track of tasks."
+  },
+  {
+   "id": "team",
+   "name": "Teamwork of bots",
+   "description": "Roles, reporting lines, shared files, group chats."
+  },
+  {
+   "id": "routinen",
+   "name": "Routines and automation",
+   "description": "Set up and tune recurring work."
+  },
+  {
+   "id": "werkzeuge",
+   "name": "Tools, skills and services",
+   "description": "Skills, scripts, connectors."
+  },
+  {
+   "id": "qualitaet",
+   "name": "Quality and checking",
+   "description": "Second reader, spot checks, flagging uncertainty, deep checks."
+  },
+  {
+   "id": "selbstverbesserung",
+   "name": "Bots improve themselves",
+   "description": "Learning loops and plans that build on what you measured. Proposals only, never unasked changes."
+  },
+  {
+   "id": "praxis",
+   "name": "Practical applications",
+   "description": "Ready-made patterns for typical fields such as email and manuscripts."
+  },
+  {
+   "id": "lernen",
+   "name": "Learning and practice",
+   "description": "Exercises, examples and counterexamples from the book for understanding, not for installing."
+  }
+ ],
+ "blocks": [
+  {
+   "id": "startpaket",
+   "title": "Starter Pack: basic rules for every bot",
+   "category": "grundregeln",
+   "kind": "regel",
+   "package": "lean",
+   "order_in_package": 1,
+   "benefit": [
+    "saving allowance",
+    "efficiency",
+    "quality",
+    "safety"
+   ],
+   "effort": "small",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "send to each bot individually (one bot is enough)",
+   "in_starter_pack": null,
+   "source": "Book and this page, top",
+   "when": "For everyone: the four basic rules for safety and reliability.",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/grundregeln/startpaket.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#startpaket"
+  },
+  {
+   "id": "b1-k4-7",
+   "title": "Template: Adding a Rule to Memory",
+   "category": "profile",
+   "kind": "regel",
+   "package": "lean",
+   "order_in_package": 2,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "small",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, 4.6 Making Rules Stick",
+   "when": "When a correction should apply from now on (Section 4.6).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/profile/b1-k4-7.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k4-7"
+  },
+  {
+   "id": "b1-k8-3",
+   "title": "Template: Reporting Uncertainties",
+   "category": "qualitaet",
+   "kind": "regel",
+   "package": "lean",
+   "order_in_package": 3,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "small",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, 8.6 Your Spot-Check Plan",
+   "when": "When the bot should name its least certain spots at the end of every report (Section 8.6).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/qualitaet/b1-k8-3.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k8-3"
+  },
+  {
+   "id": "b1-anhang-1",
+   "title": "Template 1: Task with Five Elements (Chapter 4)",
+   "category": "auftraege",
+   "kind": "vorlage",
+   "package": "lean",
+   "order_in_package": 4,
+   "benefit": [
+    "saving allowance",
+    "quality",
+    "efficiency"
+   ],
+   "effort": "small",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, appendix",
+   "when": "When you write a task with the five elements: goal, context, boundaries, success criterion, and report (Chapter 4).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/auftraege/b1-anhang-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-anhang-1"
+  },
+  {
+   "id": "b1-k7-1",
+   "title": "Template: Turning a Procedure into a Skill",
+   "category": "werkzeuge",
+   "kind": "vorlage",
+   "package": "medium",
+   "order_in_package": 1,
+   "benefit": [
+    "efficiency"
+   ],
+   "effort": "medium",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, 7.3 Creating a Skill",
+   "when": "When a procedure has worked well and you want to start it with a single sentence from now on (Section 7.3).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/werkzeuge/b1-k7-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k7-1"
+  },
+  {
+   "id": "b1-k16-1",
+   "title": "Template: Connecting a Service",
+   "category": "werkzeuge",
+   "kind": "vorlage",
+   "package": "medium",
+   "order_in_package": 2,
+   "benefit": [
+    "saving allowance",
+    "efficiency"
+   ],
+   "effort": "medium",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "works with a single bot",
+   "in_starter_pack": "teil",
+   "source": "Book, 16.1 Connecting Apps: Connectors and Plugins",
+   "when": "When the bot should connect another service, such as email or a calendar (Section 16.1).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/werkzeuge/b1-k16-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k16-1"
+  },
+  {
+   "id": "b1-anhang-2",
+   "title": "Template 2: A Bot’s Profile (Chapter 4)",
+   "category": "profile",
+   "kind": "vorlage",
+   "package": "medium",
+   "order_in_package": 3,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "small",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "works with a single bot",
+   "in_starter_pack": "teil",
+   "source": "Book, appendix",
+   "when": "When you give a bot a profile with its key facts (Chapter 4).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/profile/b1-anhang-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-anhang-2"
+  },
+  {
+   "id": "b1-anhang-3",
+   "title": "Template 3: House Rules (Chapter 6)",
+   "category": "grundregeln",
+   "kind": "regel",
+   "package": "medium",
+   "order_in_package": 4,
+   "benefit": [
+    "quality",
+    "safety"
+   ],
+   "effort": "small",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "send to each bot individually (one bot is enough)",
+   "in_starter_pack": "teil",
+   "source": "Book, appendix",
+   "when": "When you write down house rules for your bot team (Chapter 6).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/grundregeln/b1-anhang-3.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-anhang-3"
+  },
+  {
+   "id": "b1-anhang-4",
+   "title": "Template 4: Reporting Rule (Chapter 5)",
+   "category": "team",
+   "kind": "vorlage",
+   "package": "medium",
+   "order_in_package": 5,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "medium",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "makes sense only with several bots",
+   "in_starter_pack": null,
+   "source": "Book, appendix",
+   "when": "When all bots should report at the start and end of a task (Chapter 5).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/team/b1-anhang-4.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-anhang-4"
+  },
+  {
+   "id": "b1-anhang-5",
+   "title": "Template 5: Handoff (Chapter 5)",
+   "category": "auftraege",
+   "kind": "vorlage",
+   "package": "medium",
+   "order_in_package": 6,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "small",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "makes sense only with several bots",
+   "in_starter_pack": null,
+   "source": "Book, appendix",
+   "when": "When one bot hands work over to another (Chapter 5).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/auftraege/b1-anhang-5.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-anhang-5"
+  },
+  {
+   "id": "b1-k5-1",
+   "title": "Template: Coordinator Profile",
+   "category": "team",
+   "kind": "profil",
+   "package": "comprehensive",
+   "order_in_package": 1,
+   "benefit": [
+    "efficiency"
+   ],
+   "effort": "medium",
+   "risk": "medium",
+   "changes": "creates or changes a bot profile",
+   "bots": "makes sense only with several bots",
+   "in_starter_pack": null,
+   "source": "Book, What About You?",
+   "when": "When you have a team of several bots and want one of them to take your tasks and hand them out (Chapter 5).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/team/b1-k5-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k5-1"
+  },
+  {
+   "id": "b1-k5-5",
+   "title": "Template: Hard Rules for Versions and Locks (Shared Memory)",
+   "category": "team",
+   "kind": "regel",
+   "package": "comprehensive",
+   "order_in_package": 2,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "small",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "makes sense only with several bots",
+   "in_starter_pack": null,
+   "source": "Book, The Lock",
+   "when": "When several bots work on the same files and shouldn’t get in each other’s way (“The Lock,” Chapter 5).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/team/b1-k5-5.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k5-5"
+  },
+  {
+   "id": "b1-k5-6",
+   "title": "Template: Checking Instructions in the Lead Bot Profile",
+   "category": "qualitaet",
+   "kind": "regel",
+   "package": "comprehensive",
+   "order_in_package": 3,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "medium",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "makes sense only with several bots",
+   "in_starter_pack": null,
+   "source": "Book, 5.6 Quality Checks by the Lead Bot",
+   "when": "When a lead bot should check its sub-bots’ “done” reports before passing them on (Section 5.6).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/qualitaet/b1-k5-6.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k5-6"
+  },
+  {
+   "id": "b1-k6-3",
+   "title": "Template: Rule Keeper Description",
+   "category": "profile",
+   "kind": "profil",
+   "package": "comprehensive",
+   "order_in_package": 4,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "medium",
+   "risk": "medium",
+   "changes": "creates or changes a bot profile",
+   "bots": "makes sense only with several bots",
+   "in_starter_pack": null,
+   "source": "Book, 6.5 The Rule Check",
+   "when": "When a bot should compare the rules of your other bots and report contradictions (Section 6.5).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/profile/b1-k6-3.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k6-3"
+  },
+  {
+   "id": "b1-k7-2",
+   "title": "Template: Commissioning a Tool",
+   "category": "werkzeuge",
+   "kind": "vorlage",
+   "package": "comprehensive",
+   "order_in_package": 5,
+   "benefit": [
+    "efficiency"
+   ],
+   "effort": "medium",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "works with a single bot",
+   "in_starter_pack": "teil",
+   "source": "Book, 7.4 Bots Build Their Own Tools",
+   "when": "When a bot should build a small tool of its own (Section 7.4).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/werkzeuge/b1-k7-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k7-2"
+  },
+  {
+   "id": "b1-k7-3",
+   "title": "Template: The Trial Period as a House Rule",
+   "category": "werkzeuge",
+   "kind": "regel",
+   "package": "comprehensive",
+   "order_in_package": 6,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "small",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, 7.5 The Trial Period",
+   "when": "When new tools should count as reliable only after a trial period (Section 7.5).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/werkzeuge/b1-k7-3.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k7-3"
+  },
+  {
+   "id": "b1-k8-4",
+   "title": "Template: Marking Uncertainty",
+   "category": "qualitaet",
+   "kind": "regel",
+   "package": "comprehensive",
+   "order_in_package": 7,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "small",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, How to Build It In",
+   "when": "When the bot should keep working even when it’s unsure, but mark the spot (Chapter 8).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/qualitaet/b1-k8-4.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k8-4"
+  },
+  {
+   "id": "b1-k10-1",
+   "title": "Template: Task List in the Main Assistant’s Profile",
+   "category": "auftraege",
+   "kind": "profil",
+   "package": "comprehensive",
+   "order_in_package": 8,
+   "benefit": [
+    "overview"
+   ],
+   "effort": "medium",
+   "risk": "medium",
+   "changes": "creates or changes a bot profile",
+   "bots": "makes sense only with several bots",
+   "in_starter_pack": null,
+   "source": "Book, 10.1 The Task List",
+   "when": "When your main assistant should keep a list of all open tasks (Section 10.1).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/auftraege/b1-k10-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k10-1"
+  },
+  {
+   "id": "b1-k10-2",
+   "title": "Template: Task Card",
+   "category": "auftraege",
+   "kind": "vorlage",
+   "package": "comprehensive",
+   "order_in_package": 9,
+   "benefit": [
+    "overview"
+   ],
+   "effort": "medium",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "makes sense only with several bots",
+   "in_starter_pack": null,
+   "source": "Book, 10.2 The Task Card",
+   "when": "When you’d rather see the status as a small task card than in sentences (Section 10.2).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/auftraege/b1-k10-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k10-2"
+  },
+  {
+   "id": "b1-k11-2",
+   "title": "Template: An Email Becomes a Task",
+   "category": "praxis",
+   "kind": "regel",
+   "package": "comprehensive",
+   "order_in_package": 10,
+   "benefit": [
+    "efficiency"
+   ],
+   "effort": "medium",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, 11.3 Work, Not Just a Reply",
+   "when": "When an incoming email should become a task for your main assistant (Section 11.3).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/praxis/b1-k11-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k11-2"
+  },
+  {
+   "id": "b1-k11-3",
+   "title": "Template: Remembering Commitments",
+   "category": "praxis",
+   "kind": "regel",
+   "package": "comprehensive",
+   "order_in_package": 11,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "small",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, 11.5 Remembering Commitments and Following Up",
+   "when": "When the Email Bot should remember commitments with a date and follow up in time (Section 11.5).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/praxis/b1-k11-3.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k11-3"
+  },
+  {
+   "id": "b1-k13-1",
+   "title": "Template: Flight Recorder as a House Rule",
+   "category": "qualitaet",
+   "kind": "regel",
+   "package": "comprehensive",
+   "order_in_package": 12,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "small",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, 13.2 When a Bot Gets Stuck",
+   "when": "When you want to trace what happened when a bot got stuck: the bot logs the start and end of risky steps (Section 13.2).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/qualitaet/b1-k13-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k13-1"
+  },
+  {
+   "id": "b1-k14-1",
+   "title": "Template: Goal and Criteria for a Learning Loop",
+   "category": "selbstverbesserung",
+   "kind": "regel",
+   "package": "comprehensive",
+   "order_in_package": 13,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "medium",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, 14.3 Criteria: What the Bot May Optimize and What It May Not",
+   "when": "When the bot should learn from your corrections and you set the goal and limits for that (Section 14.3).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/selbstverbesserung/b1-k14-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k14-1"
+  },
+  {
+   "id": "b1-k15-1",
+   "title": "Template: Kicking Off a Group Chat",
+   "category": "team",
+   "kind": "vorlage",
+   "package": "comprehensive",
+   "order_in_package": 14,
+   "benefit": [
+    "efficiency"
+   ],
+   "effort": "small",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "makes sense only with several bots",
+   "in_starter_pack": null,
+   "source": "Book, 15.2 Group Chats",
+   "when": "When several bots should work together in a group chat (Section 15.2).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/team/b1-k15-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k15-1"
+  },
+  {
+   "id": "b1-k17-1",
+   "title": "Template: Blueprint with the Main Assistant",
+   "category": "selbstverbesserung",
+   "kind": "vorlage",
+   "package": "comprehensive",
+   "order_in_package": 15,
+   "benefit": [
+    "efficiency"
+   ],
+   "effort": "medium",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "makes sense only with several bots",
+   "in_starter_pack": null,
+   "source": "Book, 17.6 What Stays the Same Everywhere",
+   "when": "When you want to design a bot system for your own field together with your main assistant (Section 17.6).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/selbstverbesserung/b1-k17-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k17-1"
+  },
+  {
+   "id": "b1-anhang-6",
+   "title": "Template 6: Second Reader (Chapter 8)",
+   "category": "qualitaet",
+   "kind": "vorlage",
+   "package": "comprehensive",
+   "order_in_package": 16,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "medium",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "makes sense only with several bots",
+   "in_starter_pack": null,
+   "source": "Book, appendix",
+   "when": "When you bring in a Second Reader who checks reports independently (Chapter 8).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/qualitaet/b1-anhang-6.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-anhang-6"
+  },
+  {
+   "id": "b1-anhang-8",
+   "title": "Template 8: Time Log (Chapter 10)",
+   "category": "messen",
+   "kind": "regel",
+   "package": "comprehensive",
+   "order_in_package": 17,
+   "benefit": [
+    "overview"
+   ],
+   "effort": "small",
+   "risk": "low to medium",
+   "changes": "adds a rule to the profile or house rules",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, appendix",
+   "when": "When your bot should compare its time estimates with the actual times (Chapter 10).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/messen/b1-anhang-8.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-anhang-8"
+  },
+  {
+   "id": "b1-anhang-9",
+   "title": "Template 9: Email Bot (Chapter 11)",
+   "category": "praxis",
+   "kind": "vorlage",
+   "package": "comprehensive",
+   "order_in_package": 18,
+   "benefit": [
+    "efficiency"
+   ],
+   "effort": "medium",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, appendix",
+   "when": "When a bot should sort your emails and prepare replies only as drafts (Chapter 11).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/praxis/b1-anhang-9.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-anhang-9"
+  },
+  {
+   "id": "b1-anhang-10",
+   "title": "Template 10: Incident Log (Chapter 13)",
+   "category": "lernen",
+   "kind": "vorlage",
+   "package": "comprehensive",
+   "order_in_package": 19,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "small",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, appendix",
+   "when": "When you start an incident log (Chapter 13).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-anhang-10.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-anhang-10"
+  },
+  {
+   "id": "b1-anhang-11",
+   "title": "Template 11: Before-and-After Comparison (Chapter 14)",
+   "category": "selbstverbesserung",
+   "kind": "vorlage",
+   "package": "comprehensive",
+   "order_in_package": 20,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "medium",
+   "risk": "low",
+   "changes": "creates a template or profile",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, appendix",
+   "when": "When the bot should compare your revision with its own version and derive rules (Chapter 14).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/selbstverbesserung/b1-anhang-11.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-anhang-11"
+  },
+  {
+   "id": "b1-k4-5",
+   "title": "Template: Test Task",
+   "category": "qualitaet",
+   "kind": "pruefung",
+   "package": "comprehensive",
+   "order_in_package": 21,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "medium",
+   "risk": "low",
+   "changes": "checks or tests, changes nothing existing",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, 4.4 The First Tests",
+   "when": "When you want to put your bot to the test with deliberately planted errors (Section 4.4).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/qualitaet/b1-k4-5.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k4-5"
+  },
+  {
+   "id": "b1-k8-1",
+   "title": "Template: Screenshot Check for the Pre-Send Check",
+   "category": "qualitaet",
+   "kind": "pruefung",
+   "package": "comprehensive",
+   "order_in_package": 22,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "medium",
+   "risk": "low",
+   "changes": "checks or tests, changes nothing existing",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, 8.3 The Screenshot Check",
+   "when": "When the bot should check how a document looks, using screenshots, before it reports “done” (Section 8.3).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/qualitaet/b1-k8-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k8-1"
+  },
+  {
+   "id": "b1-k8-5",
+   "title": "Template: Deep Check",
+   "category": "qualitaet",
+   "kind": "pruefung",
+   "package": "comprehensive",
+   "order_in_package": 23,
+   "benefit": [
+    "quality"
+   ],
+   "effort": "medium",
+   "risk": "low",
+   "changes": "checks or tests, changes nothing existing",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, How to Build It In",
+   "when": "When a bot should thoroughly rework the spots marked as uncertain (Chapter 8).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/qualitaet/b1-k8-5.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k8-5"
+  },
+  {
+   "id": "b1-k12-1",
+   "title": "Template: “Waste Check” Routine",
+   "category": "routinen",
+   "kind": "routine",
+   "package": "comprehensive",
+   "order_in_package": 24,
+   "benefit": [
+    "saving allowance"
+   ],
+   "effort": "medium",
+   "risk": "medium",
+   "changes": "sets up a recurring run that keeps using your allowance",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, 12.5 When Automation Pays Off",
+   "when": "When a routine should look for waste in your routines and tasks once a week (Section 12.5).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/routinen/b1-k12-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k12-1"
+  },
+  {
+   "id": "b1-anhang-7",
+   "title": "Template 7: Morning Report (Chapter 9)",
+   "category": "routinen",
+   "kind": "routine",
+   "package": "comprehensive",
+   "order_in_package": 25,
+   "benefit": [
+    "overview"
+   ],
+   "effort": "medium",
+   "risk": "medium",
+   "changes": "sets up a recurring run that keeps using your allowance",
+   "bots": "works with a single bot",
+   "in_starter_pack": null,
+   "source": "Book, appendix",
+   "when": "When you want a short morning report as a routine (Chapter 9).",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/routinen/b1-anhang-7.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-anhang-7"
+  },
+  {
+   "id": "b1-k2-1",
+   "title": "The Question",
+   "category": "lernen",
+   "kind": "gegenbeispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 2.1 Delegate, Don’t Ask",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k2-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k2-1"
+  },
+  {
+   "id": "b1-k2-2",
+   "title": "The Task",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 2.1 Delegate, Don’t Ask",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k2-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k2-2"
+  },
+  {
+   "id": "b1-k2-3",
+   "title": "Template: A Report You Can Check",
+   "category": "grundregeln",
+   "kind": "regel",
+   "package": "lean",
+   "note": "in the Starter Pack: no card of its own",
+   "source": "Book, 2.4 Trust Comes from Checking",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/grundregeln/b1-k2-3.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k2-3"
+  },
+  {
+   "id": "b1-k3-1",
+   "title": "Do It Now: Your First Message",
+   "category": "lernen",
+   "kind": "uebung",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, Step 5: Your First Message",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k3-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k3-1"
+  },
+  {
+   "id": "b1-k3-2",
+   "title": "Template: Summarizer Description",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, Step 2: Write the Description",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k3-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k3-2"
+  },
+  {
+   "id": "b1-k3-3",
+   "title": "Do It Now: A Rule That Sticks",
+   "category": "lernen",
+   "kind": "uebung",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, Step 4: Play Around",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k3-3.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k3-3"
+  },
+  {
+   "id": "b1-k3-4",
+   "title": "The “Summary” Skill",
+   "category": "lernen",
+   "kind": "uebung",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, Step 5: A First Skill (for the Curious)",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k3-4.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k3-4"
+  },
+  {
+   "id": "b1-k4-1",
+   "title": "Template: Typography Check Instructions",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, Reporting: What Does It Report, to Whom, and When?",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k4-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k4-1"
+  },
+  {
+   "id": "b1-k4-2",
+   "title": "The Weak Version",
+   "category": "lernen",
+   "kind": "gegenbeispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, Reporting: What Does It Report, to Whom, and When?",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k4-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k4-2"
+  },
+  {
+   "id": "b1-k4-3",
+   "title": "Do It Now: Your First Instructions",
+   "category": "lernen",
+   "kind": "uebung",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, Reporting: What Does It Report, to Whom, and When?",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k4-3.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k4-3"
+  },
+  {
+   "id": "b1-k4-4",
+   "title": "Template: Typography Bot Profile",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 4.3 Profile and Description: Giving the Bot a Role",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k4-4.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k4-4"
+  },
+  {
+   "id": "b1-k4-6",
+   "title": "Template: Correction",
+   "category": "lernen",
+   "kind": "uebung",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 4.5 Correct, Don’t Start Over",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k4-6.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k4-6"
+  },
+  {
+   "id": "b1-k4-8",
+   "title": "Do It Now: Your First Rule in Memory",
+   "category": "lernen",
+   "kind": "uebung",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 4.6 Making Rules Stick",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k4-8.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k4-8"
+  },
+  {
+   "id": "b1-k5-2",
+   "title": "Weak and Strong End Reports",
+   "category": "lernen",
+   "kind": "gegenbeispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 5.3 Reporting Lines: Who Tells Whom What",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k5-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k5-2"
+  },
+  {
+   "id": "b1-k5-3",
+   "title": "Template: Reporting Rule (Shared Memory)",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 5.3 Reporting Lines: Who Tells Whom What",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k5-3.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k5-3"
+  },
+  {
+   "id": "b1-k5-4",
+   "title": "Template: Handoff to the Next Bot",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 5.4 Handoffs That Lose Nothing",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k5-4.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k5-4"
+  },
+  {
+   "id": "b1-k6-1",
+   "title": "Template: House Rules for Your Pre-Send Check Team",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 6.3 Hard Rules and Preferences",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k6-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k6-1"
+  },
+  {
+   "id": "b1-k6-2",
+   "title": "A Weak Rule and a Strong Rule",
+   "category": "lernen",
+   "kind": "gegenbeispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 6.4 The Anatomy of a Good Rule",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k6-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k6-2"
+  },
+  {
+   "id": "b1-k8-2",
+   "title": "Template: Second Reader Profile",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 8.4 The Second Read",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k8-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k8-2"
+  },
+  {
+   "id": "b1-k9-1",
+   "title": "Template: “Morning Report” Routine",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 9.6 Your Morning Report",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k9-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k9-1"
+  },
+  {
+   "id": "b1-k9-2",
+   "title": "Do It Now: The First Morning Report",
+   "category": "lernen",
+   "kind": "uebung",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 9.6 Your Morning Report",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k9-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k9-2"
+  },
+  {
+   "id": "b1-k10-3",
+   "title": "Template: Time Log as a House Rule",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 10.4 The Time-Estimate Puzzle",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k10-3.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k10-3"
+  },
+  {
+   "id": "b1-k11-1",
+   "title": "Template: Email Bot Profile",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 11.1 The Inbox Watch",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k11-1.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k11-1"
+  },
+  {
+   "id": "b1-k13-2",
+   "title": "Template: Incident Log",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 13.6 Your Incident Log",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k13-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k13-2"
+  },
+  {
+   "id": "b1-k14-2",
+   "title": "Template: Before-and-After Comparison",
+   "category": "lernen",
+   "kind": "beispiel",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, 14.5 From Difference to Rule",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/lernen/b1-k14-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k14-2"
+  },
+  {
+   "id": "b1-k16-2",
+   "title": "Template: Routine for Manuscript Intake",
+   "category": "praxis",
+   "kind": "routine",
+   "package": null,
+   "note": "learning material: in no package",
+   "source": "Book, An Example from the Editing Business: Manuscript Intake",
+   "url": "https://daholl92.github.io/grok-bot-guide-instructions/bausteine/praxis/b1-k16-2.md",
+   "anchor": "https://daholl92.github.io/grok-bot-guide-instructions/#b1-k16-2"
+  }
+ ]
+}

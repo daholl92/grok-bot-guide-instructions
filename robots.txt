@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daholl92.github.io/grok-bot-guide-instructions/sitemap.xml
