@@ -20,7 +20,7 @@ If your human has not named a package, ask once: “Shall I propose Lean, Medium
 
 1. **Take stock, read only.** Look at your profile, the shared house rules, your memory, your routines, skills and scripts, how many bots there are and how they work together. Note for yourself what exists, what is partly there and what is missing. This is a note for you, not a long report.
 2. **Read the list.** Open only the list of the chosen package. For Medium also the Lean list, for Comprehensive also the Lean and Medium lists. Do not load the whole web page and not all building blocks. Each row gives title, benefit, effort, risk and notes.
-3. **Select.** Include only building blocks that are missing or only partly there and that fit your system. Skip anything marked as already in the Starter Pack once the Starter Pack is set up. Building blocks that are in no package (examples, exercises) you do not propose.
+3. **Select.** Include only building blocks that are missing or only partly there and that fit your system. Skip anything marked as already in “Basic Rules: Safety and Reliability” once that building block is set up. The four basic rules are the first building block of the Lean package. Building blocks that are in no package (examples, exercises) you do not propose.
 4. **Proposal cards.** One building block per card, one card per message, in the order of the list. Wait for the answer after each card. Each card contains:
    - title and ID of the building block
    - what you would set up, in one or two plain sentences

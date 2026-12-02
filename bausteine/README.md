@@ -6,7 +6,7 @@ Each building block has its own file. The packages (Lean, Medium, Comprehensive)
 
 Rules that apply to almost every bot: safety, error behavior, reports you can verify.
 
-- [Starter Pack: basic rules for every bot](grundregeln/startpaket.md) (Lean)
+- [Basic Rules: Safety and Reliability](grundregeln/grundregeln-sicherheit.md) (Lean)
 - [Template: A Report You Can Check](grundregeln/b1-k2-3.md) (Lean)
 - [Template 3: House Rules (Chapter 6)](grundregeln/b1-anhang-3.md) (Medium)
 

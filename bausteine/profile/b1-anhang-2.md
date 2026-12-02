@@ -8,7 +8,7 @@
 - Effort: small (one sentence, a few minutes)
 - Risk: low: only creates something new
 - Fits: works with a single bot
-- Starter Pack: parts of this are already in the Starter Pack. Check what is missing before adding it.
+- Basic rules: parts of this are already in the building block “Basic Rules: Safety and Reliability” (Lean package) (ID grundregeln-sicherheit). Check what is missing before adding it.
 - Source in the book: Book, appendix
 
 When it helps: When you give a bot a profile with its key facts (Chapter 4).

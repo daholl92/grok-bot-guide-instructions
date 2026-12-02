@@ -8,7 +8,7 @@
 - Effort: small (one sentence, a few minutes)
 - Risk: low to medium: only adds, preview before saving
 - Fits: send to each bot individually (one bot is enough)
-- Starter Pack: parts of this are already in the Starter Pack. Check what is missing before adding it.
+- Basic rules: parts of this are already in the building block “Basic Rules: Safety and Reliability” (Lean package) (ID grundregeln-sicherheit). Check what is missing before adding it.
 - Source in the book: Book, appendix
 
 When it helps: When you write down house rules for your bot team (Chapter 6).

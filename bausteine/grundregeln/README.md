@@ -4,6 +4,6 @@ Rules that apply to almost every bot: safety, error behavior, reports you can ve
 
 | ID | Building block | Package | Kind |
 |---|---|---|---|
-| startpaket | [Starter Pack: basic rules for every bot](startpaket.md) | Lean | adds a rule to the profile or house rules |
+| grundregeln-sicherheit | [Basic Rules: Safety and Reliability](grundregeln-sicherheit.md) | Lean | adds a rule to the profile or house rules |
 | b1-k2-3 | [Template: A Report You Can Check](b1-k2-3.md) | Lean | adds a rule to the profile or house rules |
 | b1-anhang-3 | [Template 3: House Rules (Chapter 6)](b1-anhang-3.md) | Medium | adds a rule to the profile or house rules |

@@ -4,6 +4,11 @@ By David Hollmer. This collection belongs to the book “The Ultimate Grok Bot G
 
 Web page to copy from: https://daholl92.github.io/grok-bot-guide-instructions/
 
+## The book
+
+- “The Ultimate Grok Bot Guide: How to Put a Whole AI Army to Work for You – Effortlessly”: [view the book on Amazon](https://www.amazon.com/dp/B0HNSMS16C)
+<!-- PLACEHOLDER Volume 2: no English edition yet. If one is published, add its Amazon link here. -->
+
 ## Quick start: your bot makes the selection
 
 Tell your bot one of these sentences:
@@ -20,7 +25,7 @@ Replace “Lean” with “Medium” or “Comprehensive” if you want another 
 
 | Package | Contents | Building blocks |
 |---|---|---|
-| [Lean](pakete/lean.md) | only the essentials: Starter Pack and a few building blocks with big benefit and small risk | up to 4 |
+| [Lean](pakete/lean.md) | only the essentials: the basic rules for safety and reliability and a few building blocks with big benefit and small risk | up to 4 |
 | [Medium](pakete/medium.md) | a fairly thorough optimization, contains Lean | up to 10 |
 | [Comprehensive](pakete/comprehensive.md) | everything sensible, contains Medium and Lean, then further suggestions | up to 35 |
 
@@ -28,7 +33,7 @@ The bot proposes only what fits your system. In addition there are 25 examples, 
 
 ## Read the book anyway
 
-It still pays to read the book, even with a package. The package saves you the work, but not the understanding: the book explains why a rule helps, where it does not fit, and how to weigh effort against benefit.
+Even with a package, it pays to read the relevant book each time. The package saves you the work, but not the understanding: the book explains why a rule helps, where it does not fit, and how to weigh effort against benefit.
 
 That way you make better decisions on every proposal card, now and later, when your system changes and new questions about economy, efficiency and quality come up. If you only say “yes” without knowing why, you will hardly be able to maintain the optimization later. Each card therefore names the place in the book where you find the background.
 
