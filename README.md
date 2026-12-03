@@ -11,13 +11,9 @@ Web page to copy from: https://daholl92.github.io/grok-bot-guide-instructions/
 
 ## Quick start: your bot makes the selection
 
-Tell your bot one of these sentences:
+Tell your bot this sentence:
 
 > Read https://daholl92.github.io/grok-bot-guide-instructions/BOT-START.md and work through the Lean package for me. First check what my system already has, choose yourself what is useful to me, and then give me well-explained proposal cards one after the other. Don't set up anything without my yes.
-
-If your bot can search the web, this sentence works too, without any address:
-
-> Search GitHub for the repository “grok-bot-guide-instructions” by David Hollmer (user daholl92, The Ultimate Grok Bot Guide), read the file BOT-START.md there, and integrate the Lean package for us. First check what my system already has, give me well-explained proposal cards one after the other, and don't set up anything without my yes.
 
 Replace “Lean” with “Medium” or “Comprehensive” if you want another package. The bot first checks its own system, selects what could be useful, and gives you well-explained proposal cards with “Yes”, “No” or “Later”. Without your approval it sets up nothing.
 
