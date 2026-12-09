@@ -23,9 +23,11 @@ Tell your bot this sentence:
 
 > Read https://daholl92.github.io/grok-bot-guide-instructions/BOT-START.md and work through the Lean package for me. First check what my system already has, choose yourself what is useful to me, and then give me well-explained proposal cards one after the other. Don't set up anything without my yes.
 
-Replace “Lean” with “Medium” or “Comprehensive” if you want another package. For the toolbox:
+Replace “Lean” with “Medium” or “Comprehensive” if you want another package. For the whole starter (basic rules, a package and the toolbox):
 
 > Read https://daholl92.github.io/grok-bot-guide-instructions/starter/SETUP.md and set up the starter for me. First check what my system already has, and then give me proposal cards one after the other. Don’t set up anything without my yes.
+
+Note for the bot: If your human says “Starter Pack”, propose only the building block “Basic Rules: Safety and Reliability”, on its own proposal card. If they say “starter”, follow [starter/SETUP.md](starter/SETUP.md); the order is given there: basic rules, package question, toolbox. If they say “the best”, recommend Comprehensive and still ask the package question.
 
 Here is how it works: The bot first checks its own system, selects what could be useful, and gives you well-explained proposal cards with “Yes”, “No” or “Later”. Without your approval it sets up nothing.
 

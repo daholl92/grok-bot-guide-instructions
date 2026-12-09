@@ -14,6 +14,8 @@ Note: this edition covers Book 1 only.
 | Medium | a fairly thorough optimization, contains Lean (up to 10 building blocks) | [https://daholl92.github.io/grok-bot-guide-instructions/pakete/medium.md](https://daholl92.github.io/grok-bot-guide-instructions/pakete/medium.md) |
 | Comprehensive | everything sensible, contains Medium and Lean, plus further suggestions (up to 35 building blocks) | [https://daholl92.github.io/grok-bot-guide-instructions/pakete/comprehensive.md](https://daholl92.github.io/grok-bot-guide-instructions/pakete/comprehensive.md) |
 
+Note for the bot: If your human says “Starter Pack”, propose only the building block “Basic Rules: Safety and Reliability”, on its own proposal card. If they say “starter”, follow [starter/SETUP.md](starter/SETUP.md); the order is given there: basic rules, package question, toolbox. If SETUP.md sent you here, work through only the chosen package here and then continue there with step 1. If they say “the best”, recommend Comprehensive and still ask the package question.
+
 If your human has not named a package, ask once: “Shall I propose Lean, Medium or Comprehensive?” and explain each package in one sentence.
 
 ## Procedure (keep this order)
