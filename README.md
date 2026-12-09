@@ -4,10 +4,18 @@ By David Hollmer. This collection belongs to the book “The Ultimate Grok Bot G
 
 Web page to copy from: https://daholl92.github.io/grok-bot-guide-instructions/
 
-## The book
+## The books
 
 - “The Ultimate Grok Bot Guide: How to Put a Whole AI Army to Work for You – Effortlessly”: [view the book on Amazon](https://www.amazon.com/dp/B0HNSMS16C)
-<!-- PLACEHOLDER Volume 2: no English edition yet. If one is published, add its Amazon link here. -->
+- Volume 2 on saving tokens (German edition only so far): “Der ultimative Grok Bot Ratgeber: Wie Sie mit deutlich weniger Token mehr Leistung aus Ihrer KI-Armee herausholen”: [view on Amazon.de](https://www.amazon.de/dp/B0HTX6MWGS)
+
+## How to proceed
+
+1. **Your first bot.** Set it up and give it a first real task (Book 1, Chapter 3).
+2. **Clear instructions.** Good instructions in five elements and the first tests (Book 1, Chapter 4).
+3. **Several bots and lasting rules.** Lead bots, sub-bots, house rules (Book 1, Chapters 5 and 6).
+4. **Keeping track.** Task list, task card, time estimates (Book 1, Chapter 10).
+5. **The starter.** Basic rules, three packages and the toolbox in the folder [starter/](starter/README.md).
 
 ## Quick start: your bot makes the selection
 
@@ -15,7 +23,11 @@ Tell your bot this sentence:
 
 > Read https://daholl92.github.io/grok-bot-guide-instructions/BOT-START.md and work through the Lean package for me. First check what my system already has, choose yourself what is useful to me, and then give me well-explained proposal cards one after the other. Don't set up anything without my yes.
 
-Replace “Lean” with “Medium” or “Comprehensive” if you want another package. The bot first checks its own system, selects what could be useful, and gives you well-explained proposal cards with “Yes”, “No” or “Later”. Without your approval it sets up nothing.
+Replace “Lean” with “Medium” or “Comprehensive” if you want another package. For the toolbox:
+
+> Read https://daholl92.github.io/grok-bot-guide-instructions/starter/SETUP.md and set up the starter for me. First check what my system already has, and then give me proposal cards one after the other. Don’t set up anything without my yes.
+
+Here is how it works: The bot first checks its own system, selects what could be useful, and gives you well-explained proposal cards with “Yes”, “No” or “Later”. Without your approval it sets up nothing.
 
 ## The three packages
 
@@ -37,6 +49,7 @@ That way you make better decisions on every proposal card, now and later, when y
 
 | Path | Contents |
 |---|---|
+| [starter/](starter/README.md) | Starter: toolbox (scripts with self-test), templates, skills, setup instructions for the bot |
 | [BOT-START.md](BOT-START.md) | Entry point for bots: procedure, card format, safety rules |
 | [pakete/](pakete/README.md) | the three package lists |
 | [bausteine/](bausteine/README.md) | every building block as its own file, sorted by category |
@@ -49,4 +62,4 @@ Every building block has a fixed ID (for example `b1-k4-7`). With this ID you al
 
 - The division into packages is a suggestion. It is not tailored to every system, which is why the bot checks what you already have first.
 - Please do not copy the whole page into a chat at once. That uses a lot of allowance, and most instructions fit only one particular situation.
-- Publisher: Der letzte Schliff, [legal notice (Impressum)](https://www.derletzteschliff.de/impressum/). This page uses no cookies, no tracking, and no external services.
+- Scripts in the starter folder: MIT license. [Legal notice (Impressum)](https://www.derletzteschliff.de/impressum/). This page uses no cookies, no tracking, and no external services.

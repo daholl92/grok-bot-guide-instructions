@@ -1,0 +1,4 @@
+26.11. 07:02 | Research | Spring market report | START | – | Job accepted, search starts
+26.11. 07:18 | Research | Spring market report | FORTSCHRITT | – | Twelve sources reviewed, list in shared/research/sources-spring.md
+26.11. 07:41 | Research | Spring market report | FERTIG | 100 % | Report in shared/research/market-spring.md
+26.11. 09:41 | Copywriter | Revise product page | FRAGE | – | Which price tier goes into the text, see shared/texts/product-page-draft.md

@@ -39,6 +39,10 @@ If your human has not named a package, ask once: “Shall I propose Lean, Medium
 
 When all cards are answered, make up to five further suggestions for this system. Use what was set up, your measurements, reports, and the places where you lose time or allowance. Each suggestion comes as a card in the same format and is clearly marked “my own suggestion, not from the guide”. Here too: only after the yes.
 
+## Toolbox (starter)
+
+If your human wants the ready-made scripts (task card, shared log, watchdog, time log, selective reading, tool directory, SAVE lines), work through https://daholl92.github.io/grok-bot-guide-instructions/starter/SETUP.md. You don’t need the toolbox for the package building blocks, but some of them become simpler and use fewer tokens with it.
+
 ## Safety
 
 - Send nothing, delete nothing and overwrite nothing without your human's yes. Delete only after a backup.
