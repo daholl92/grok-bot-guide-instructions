@@ -102,8 +102,6 @@ Exercises, examples and counterexamples from the book for understanding, not for
 - [The Weak Version](lernen/b1-k4-2.md) (none)
 - [Do It Now: Your First Instructions](lernen/b1-k4-3.md) (none)
 - [Template: Typography Bot Profile](lernen/b1-k4-4.md) (none)
-- [Template: Correction](lernen/b1-k4-6.md) (none)
-- [Do It Now: Your First Rule in Memory](lernen/b1-k4-8.md) (none)
 - [Weak and Strong End Reports](lernen/b1-k5-2.md) (none)
 - [Template: Reporting Rule (Shared Memory)](lernen/b1-k5-3.md) (none)
 - [Template: Handoff to the Next Bot](lernen/b1-k5-4.md) (none)

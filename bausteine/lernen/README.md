@@ -14,8 +14,6 @@ Exercises, examples and counterexamples from the book for understanding, not for
 | b1-k4-2 | [The Weak Version](b1-k4-2.md) | none | counterexample for comparison, do not use |
 | b1-k4-3 | [Do It Now: Your First Instructions](b1-k4-3.md) | none | exercise from the book |
 | b1-k4-4 | [Template: Typography Bot Profile](b1-k4-4.md) | none | example to look at, do not send to the bot |
-| b1-k4-6 | [Template: Correction](b1-k4-6.md) | none | exercise from the book |
-| b1-k4-8 | [Do It Now: Your First Rule in Memory](b1-k4-8.md) | none | exercise from the book |
 | b1-k5-2 | [Weak and Strong End Reports](b1-k5-2.md) | none | counterexample for comparison, do not use |
 | b1-k5-3 | [Template: Reporting Rule (Shared Memory)](b1-k5-3.md) | none | example to look at, do not send to the bot |
 | b1-k5-4 | [Template: Handoff to the Next Bot](b1-k5-4.md) | none | example to look at, do not send to the bot |
