@@ -15,7 +15,7 @@ Web page to copy from: https://daholl92.github.io/grok-bot-guide-instructions/
 2. **Clear instructions.** Good instructions in five elements and the first tests (Book 1, Chapter 4).
 3. **Several bots and lasting rules.** Lead bots, sub-bots, house rules (Book 1, Chapters 5 and 6).
 4. **Keeping track.** Task list, task card, time estimates (Book 1, Chapter 10).
-5. **The starter.** Basic rules, three packages and the toolbox in the folder [starter/](starter/README.md).
+5. **The starter pack.** Basic rules, three packages and the toolbox in the folder [starter/](starter/README.md).
 
 ## Quick start: your bot makes the selection
 
@@ -23,9 +23,9 @@ Tell your bot this sentence:
 
 > Read https://daholl92.github.io/grok-bot-guide-instructions/BOT-START.md and work through the Lean package for me. First check what my system already has, choose yourself what is useful to me, and then give me well-explained proposal cards one after the other. Don't set up anything without my yes.
 
-Replace “Lean” with “Medium” or “Comprehensive” if you want another package. For the whole starter (basic rules, a package and the toolbox):
+Replace “Lean” with “Medium” or “Comprehensive” if you want another package. For the whole starter pack (basic rules, a package and the toolbox):
 
-> Read https://daholl92.github.io/grok-bot-guide-instructions/starter/SETUP.md and set up the starter for me. First check what my system already has, and then give me proposal cards one after the other. Don’t set up anything without my yes.
+> Read https://daholl92.github.io/grok-bot-guide-instructions/starter/SETUP.md and set up the starter pack for me. First check what my system already has, and then give me proposal cards one after the other. Don’t set up anything without my yes.
 
 Note for the bot: If your human says “Starter Pack”, propose only the building block “Basic Rules: Safety and Reliability”, on its own proposal card. If they say “starter”, follow [starter/SETUP.md](starter/SETUP.md); the order is given there: basic rules, package question, toolbox. If they say “the best”, recommend Comprehensive and still ask the package question.
 
@@ -51,7 +51,7 @@ That way you make better decisions on every proposal card, now and later, when y
 
 | Path | Contents |
 |---|---|
-| [starter/](starter/README.md) | Starter: toolbox (scripts with self-test), templates, skills, setup instructions for the bot |
+| [starter/](starter/README.md) | Starter pack: toolbox (scripts with self-test), templates, skills, setup instructions for the bot |
 | [BOT-START.md](BOT-START.md) | Entry point for bots: procedure, card format, safety rules |
 | [pakete/](pakete/README.md) | the three package lists |
 | [bausteine/](bausteine/README.md) | every building block as its own file, sorted by category |

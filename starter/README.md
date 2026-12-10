@@ -1,4 +1,4 @@
-# Starter: tools and templates for an economical bot system
+# Starter pack: tools and templates for an economical bot system
 
 This folder contains everything you can download to set up an economical bot system: small scripts that run without a language model, templates and skills. The scripts do what needs no language model: counting, comparing, searching, checking whether anything has happened. Your bots then read only what really needs judgment, and that saves tokens.
 
@@ -9,11 +9,11 @@ Why this works and how the parts fit together is explained in the books. Here yo
 
 The tools and templates come from Volume 2. The section numbers below refer to that volume.
 
-## How to set up the starter
+## How to set up the starter pack
 
 You don’t have to program anything. Copy this sentence into the chat of your main bot:
 
-> Read https://daholl92.github.io/grok-bot-guide-instructions/starter/SETUP.md and set up the starter for me. Show me before each step what you want to add, and don’t set up anything without my yes.
+> Read https://daholl92.github.io/grok-bot-guide-instructions/starter/SETUP.md and set up the starter pack for me. Show me before each step what you want to add, and don’t set up anything without my yes.
 
 Your bot downloads the files, runs the self-test and then proposes, step by step, what it will set up.
 
